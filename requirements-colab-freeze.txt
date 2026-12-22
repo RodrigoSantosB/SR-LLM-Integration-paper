@@ -94,7 +94,7 @@ dlib==19.24.6
 dm-tree==0.1.9
 docker-pycreds==0.4.0
 docstring-parser==0.16
-docutils==0.21.2
+docutils==0.23.1
 dopamine-rl==4.1.2
 duckdb==1.2.2
 earthengine-api==1.5.13
