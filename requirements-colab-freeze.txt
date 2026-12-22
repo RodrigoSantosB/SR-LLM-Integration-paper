@@ -362,7 +362,7 @@ opt-einsum==3.4.0
 optax==0.2.4
 optree==0.15.0
 orbax-checkpoint==0.11.13
-orjson==3.10.18
+orjson==3.13.0
 osqp==1.0.3
 packaging==24.2
 pandas==2.2.2
